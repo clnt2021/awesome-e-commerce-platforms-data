@@ -1,0 +1,13 @@
+name: "OroCommerce"
+description: "OroCommerce is an open-source B2B e-commerce platform built for manufacturers, distributors, and wholesalers. It includes workflow management, customer-specific pricing, and CRM integration. A free community edition is available for self-hosting."
+source_url: "https://orocommerce.com/"
+category: "B2B Commerce"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "b2b"
+  - "php"
+  - "wholesale"
+icon_url: "https://icons.duckduckgo.com/ip3/orocommerce.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://orocommerce.com/>\n- Repository: <https://github.com/orocommerce/crm-commerce>\n\nLicense: OSL-3.0.\n"
+updated_at: "2026-11-21 19:49"

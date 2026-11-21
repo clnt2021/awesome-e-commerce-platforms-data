@@ -1,0 +1,76 @@
+- id: paid
+  name: "Paid"
+- id: api
+  name: "API"
+- id: hosted
+  name: "Hosted"
+- id: d2c
+  name: "D2C"
+- id: open-source
+  name: "Open Source"
+- id: self-hosted
+  name: "Self-Hosted"
+- id: free-plan
+  name: "Free Plan"
+- id: wordpress
+  name: "WordPress"
+- id: php
+  name: "PHP"
+- id: enterprise
+  name: "Enterprise"
+- id: b2b
+  name: "B2B"
+- id: omnichannel
+  name: "Omnichannel"
+- id: mysql
+  name: "MySQL"
+- id: european
+  name: "European"
+- id: node-js
+  name: "Node.js"
+- id: headless
+  name: "Headless"
+- id: graphql
+  name: "GraphQL"
+- id: python
+  name: "Python"
+- id: typescript
+  name: "TypeScript"
+- id: symfony
+  name: "Symfony"
+- id: website-builder
+  name: "Website Builder"
+- id: smb
+  name: "SMB"
+- id: freemium
+  name: "Freemium"
+- id: embeddable
+  name: "Embeddable"
+- id: mach
+  name: "MACH"
+- id: creative
+  name: "Creative"
+- id: payment-processing
+  name: "Payment Processing"
+- id: lightweight
+  name: "Lightweight"
+- id: net
+  name: ".NET"
+- id: asp-net
+  name: "ASP.NET"
+- id: wholesale
+  name: "Wholesale"
+- id: multi-vendor
+  name: "Multi-Vendor"
+- id: marketplace
+  name: "Marketplace"
+- id: saas
+  name: "SaaS"
+- id: digital-products
+  name: "Digital Products"
+- id: creator-economy
+  name: "Creator Economy"
+- id: merchant-of-record
+  name: "Merchant of Record"
+- id: ai-powered
+  name: "AI-Powered"

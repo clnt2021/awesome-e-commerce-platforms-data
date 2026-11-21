@@ -1,0 +1,12 @@
+name: "Lemon Squeezy"
+description: "Lemon Squeezy is a merchant of record platform for selling software and digital products globally. It manages checkout, taxes, subscriptions, and affiliate payouts. It charges transaction fees with no monthly subscription."
+source_url: "https://www.lemonsqueezy.com/"
+category: "Digital Products"
+tags:
+  - "freemium"
+  - "digital-products"
+  - "saas"
+  - "merchant-of-record"
+icon_url: "https://icons.duckduckgo.com/ip3/www.lemonsqueezy.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.lemonsqueezy.com/>\n\nLicense: Proprietary.\n"
+updated_at: "2026-11-21 19:49"

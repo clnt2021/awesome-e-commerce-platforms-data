@@ -1,0 +1,13 @@
+name: "Salesforce Commerce Cloud"
+description: "Salesforce Commerce Cloud is an enterprise B2B and B2C e-commerce platform hosted on the Salesforce cloud. It includes AI-powered recommendations, order management, and omnichannel capabilities. Pricing is quote-based for enterprise customers."
+source_url: "https://www.salesforce.com/products/commerce-cloud/overview"
+category: "B2B Commerce"
+tags:
+  - "enterprise"
+  - "paid"
+  - "api"
+  - "b2b"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/www.salesforce.com.ico"
+markdown: "## Pricing\n\nEnterprise.\n\n## Links\n\n- Website: <https://www.salesforce.com/products/commerce-cloud/overview>\n\nLicense: Proprietary.\n"
+updated_at: "2026-11-21 19:49"

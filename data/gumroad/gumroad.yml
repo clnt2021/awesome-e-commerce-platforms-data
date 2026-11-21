@@ -1,0 +1,11 @@
+name: "Gumroad"
+description: "Gumroad is a platform for creators to sell digital products, memberships, and physical goods directly to buyers. It handles checkout, hosting, and file delivery with no monthly fee, taking a percentage of sales. It is aimed at individual creators and small sellers."
+source_url: "https://gumroad.com/"
+category: "Digital Products"
+tags:
+  - "freemium"
+  - "digital-products"
+  - "creator-economy"
+icon_url: "https://icons.duckduckgo.com/ip3/gumroad.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://gumroad.com/>\n\nLicense: Proprietary.\n"
+updated_at: "2026-11-21 19:49"

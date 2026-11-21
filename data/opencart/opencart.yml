@@ -1,0 +1,12 @@
+name: "OpenCart"
+description: "OpenCart is an open-source PHP-based e-commerce platform for self-hosted online stores. It features a lightweight admin interface, extensions marketplace, and multi-store functionality. The core code is free to download and modify."
+source_url: "https://www.opencart.com/"
+category: "Open-Source E-commerce"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "php"
+  - "lightweight"
+icon_url: "https://icons.duckduckgo.com/ip3/www.opencart.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.opencart.com/>\n- Repository: <https://github.com/opencart/opencart>\n\nLicense: GNU GPL v3.\n"
+updated_at: "2026-11-21 19:49"

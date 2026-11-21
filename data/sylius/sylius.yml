@@ -1,0 +1,13 @@
+name: "Sylius"
+description: "Sylius is an open-source e-commerce platform for PHP and Symfony, designed as a headless solution. It provides a decoupled backend with APIs and a customizable admin interface. The community edition is free and self-hosted."
+source_url: "https://sylius.com/"
+category: "Headless Commerce"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "api"
+  - "php"
+  - "symfony"
+icon_url: "https://icons.duckduckgo.com/ip3/sylius.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://sylius.com/>\n- Repository: <https://github.com/Sylius/Sylius>\n\nLicense: MIT.\n"
+updated_at: "2026-11-21 19:49"
