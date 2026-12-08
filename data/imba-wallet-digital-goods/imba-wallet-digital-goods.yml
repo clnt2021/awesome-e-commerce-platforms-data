@@ -1,0 +1,11 @@
+name: "IMBA Wallet Digital Goods & Agent API"
+description: "Multi-chain crypto wallet and Ed25519 Agent API / MCP delivering instant travel eSIMs across 150+ countries, ~20,000 global digital gift cards, and virtual Visa/Mastercard cards via web app, Telegram Mini App (@imbawallet_bot), and OpenAPI 3.0.3."
+source_url: "https://imbawallet.com/"
+category: "Digital Products"
+tags:
+  - "digital-goods"
+  - "esim"
+  - "gift-cards"
+  - "api"
+  - "mcp"
+icon_url: "https://imbawallet.com/assets/imba_wallet_logo.png"
